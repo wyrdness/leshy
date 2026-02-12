@@ -1,0 +1,408 @@
+{
+  "category": "ENTITY_SPIRIT",
+
+  "meta": {
+    "version": "1.0.0",
+    "schema_version": "1.0.0",
+    "last_updated": "2026-01-14",
+    "repository": "https://github.com/wyrdness/leshy",
+    "maintainers": [
+      {
+        "name": "Wyrdness Team",
+        "github": "wyrdness",
+        "role": "maintainer"
+      }
+    ],
+    "license": {
+      "data": "CC0-1.0",
+      "content": "CC-BY-4.0"
+    }
+  },
+
+  "phenomenon": {
+    "id": "leshy",
+    "name": "Leshy",
+    "aliases": [
+      {
+        "name": "Lesovik",
+        "language": "Russian",
+        "region": "Russia",
+        "meaning": "forest man"
+      },
+      {
+        "name": "Leshii",
+        "language": "Russian",
+        "region": "Slavic regions"
+      },
+      {
+        "name": "Lesovyk",
+        "language": "Ukrainian",
+        "region": "Ukraine"
+      }
+    ],
+    "category": "ENTITY_SPIRIT",
+    "subcategory": "Fae/Folklore",
+    "tags": [
+      "slavic",
+      "forest-spirit",
+      "shape-shifter",
+      "guardian",
+      "nature-deity",
+      "folklore",
+      "protective",
+      "dangerous"
+    ],
+    "status": "traditional_folklore",
+    "description": {
+      "summary": "A Slavic forest guardian spirit, male woodland deity that protects forests and animals. Capable of shape-shifting and changing size from tall as trees to small as grass.",
+      "full": "The Leshy is a male woodland spirit from Slavic folklore who acts as protector and ruler of the forest. Characterized by a green beard, grass-like hair, and ability to change size dramatically, the Leshy can appear as a peasant, relative, forest creature, or towering tree-tall giant. He leads disrespectful travelers astray, can tickle people to death, and abducts children, but shows favor to those who respect the forest through offerings and proper conduct. Each Leshy rules a specific forest domain and may have territorial disputes with neighboring forest spirits."
+    },
+    "etymology": {
+      "origin": "From Old Russian 'лѣсъ' (les), meaning 'forest'",
+      "meaning": "Forest dweller, forest spirit",
+      "first_use": "Ancient Slavic oral traditions"
+    }
+  },
+
+  "classification": {
+    "taxonomy": {
+      "category": "ENTITY_SPIRIT",
+      "type": "Nature Spirit",
+      "subtype": "Forest Guardian",
+      "variant": "Slavic"
+    },
+    "related_phenomena": [
+      {
+        "id": "rusalka",
+        "name": "Rusalka",
+        "relationship": "related",
+        "description": "Slavic water spirit, counterpart to forest spirits"
+      },
+      {
+        "id": "vila",
+        "name": "Vila",
+        "relationship": "related",
+        "description": "Slavic nature spirits, female fairy-like beings"
+      },
+      {
+        "id": "fairies",
+        "name": "Fairies",
+        "relationship": "similar",
+        "description": "European nature spirits with similar protective/vengeful nature"
+      }
+    ]
+  },
+
+  "characteristics": {
+    "physical": {
+      "height": {
+        "min": 0.1,
+        "max": 30.0,
+        "unit": "meters",
+        "confidence": "medium",
+        "notes": "Can change from grass-height to tree-height"
+      },
+      "coloration": [
+        "green (beard and hair)",
+        "earth tones",
+        "bark-like skin",
+        "variable depending on form"
+      ],
+      "features": [
+        {
+          "feature": "Green beard",
+          "description": "Distinctive green facial hair made of moss or grass",
+          "frequency": "always"
+        },
+        {
+          "feature": "Grass-like hair",
+          "description": "Hair resembling grass, leaves, or forest vegetation",
+          "frequency": "always"
+        },
+        {
+          "feature": "Animal features",
+          "description": "May have horns, hooves, or other animal characteristics",
+          "frequency": "common"
+        },
+        {
+          "feature": "Glowing green eyes",
+          "description": "Eyes that glow green, especially at night",
+          "frequency": "common"
+        },
+        {
+          "feature": "No shadow",
+          "description": "Casts no shadow in some accounts",
+          "frequency": "occasional"
+        },
+        {
+          "feature": "Backward clothes",
+          "description": "May wear peasant clothes backwards",
+          "frequency": "occasional"
+        }
+      ],
+      "morphology": "Highly variable due to shape-shifting abilities. Can appear as tall as the tallest trees or shrink to the size of grass blades. Often appears as an old man or peasant when in human form."
+    },
+    "abilities": [
+      {
+        "ability": "Size changing",
+        "description": "Can grow as tall as trees or shrink as small as grass",
+        "frequency": "common",
+        "evidence_level": "folklore"
+      },
+      {
+        "ability": "Shape-shifting",
+        "description": "Can appear as peasant, relative, forest animals, or natural features",
+        "frequency": "common",
+        "evidence_level": "folklore"
+      },
+      {
+        "ability": "Animal control",
+        "description": "Commands forest animals and can send them as messengers or guardians",
+        "frequency": "common",
+        "evidence_level": "folklore"
+      },
+      {
+        "ability": "Creating illusions",
+        "description": "Makes travelers lost through disorienting illusions",
+        "frequency": "common",
+        "evidence_level": "folklore"
+      },
+      {
+        "ability": "Voice mimicry",
+        "description": "Can imitate voices of loved ones to lure travelers",
+        "frequency": "common",
+        "evidence_level": "folklore"
+      },
+      {
+        "ability": "Tickling to death",
+        "description": "May tickle victims until they die from exhaustion or madness",
+        "frequency": "occasional",
+        "evidence_level": "folklore"
+      }
+    ],
+    "behavior": {
+      "activity_period": "any",
+      "disposition": "neutral",
+      "social_structure": "solitary",
+      "habitat_preference": [
+        "dense forest",
+        "old-growth woodland",
+        "sacred groves",
+        "remote wilderness"
+      ],
+      "diet": "Not applicable (spirit being)",
+      "patterns": [
+        "Protects specific forest territory",
+        "Punishes disrespectful humans",
+        "Rewards those who show proper respect",
+        "Leads travelers astray through misdirection",
+        "May compete with other leshies over territory",
+        "More active during autumn and winter"
+      ]
+    }
+  },
+
+  "distribution": {
+    "range": {
+      "description": "Throughout Slavic regions, particularly Russia, Ukraine, Belarus, and Eastern Europe. Associated with forested areas across traditional Slavic territories.",
+      "continents": ["Europe", "Asia"],
+      "countries": ["Russia", "Ukraine", "Belarus", "Poland", "Czech Republic", "Slovakia"],
+      "regions": [
+        "Siberian forests",
+        "Carpathian Mountains",
+        "Russian taiga",
+        "Eastern European woodlands"
+      ]
+    },
+    "temporal": {
+      "first_recorded": {
+        "date": "Pre-Christian Slavic period",
+        "circa": true,
+        "source": "Ancient oral traditions"
+      },
+      "peak_activity_periods": [
+        {
+          "period": "Pre-Christian era",
+          "description": "Height of forest spirit worship"
+        },
+        {
+          "period": "Medieval period",
+          "description": "Continued belief despite Christianization"
+        }
+      ],
+      "seasonal_patterns": "Traditionally believed to die in October and resurrect in spring, though most active in autumn"
+    }
+  },
+
+  "history": {
+    "origins": {
+      "cultural_roots": "Ancient Slavic animistic beliefs in nature spirits and forest deities. Pre-Christian worship of woodland guardians as part of natural world veneration.",
+      "earliest_accounts": "Oral traditions dating to pre-Christian Slavic paganism",
+      "folklore_connections": "Connected to broader Slavic nature spirit traditions including domovoi (house spirit), vodyanoy (water spirit), and other elemental beings."
+    },
+    "timeline": [
+      {
+        "date": "Pre-9th century",
+        "event": "Leshy worship in pagan Slavic culture",
+        "significance": "Forest spirit veneration as part of animistic belief system",
+        "source": "Archaeological and anthropological evidence"
+      },
+      {
+        "date": "10th-12th century",
+        "event": "Christianization of Slavic lands",
+        "significance": "Leshy belief persists alongside Christianity, often demonized",
+        "source": "Historical church records"
+      },
+      {
+        "date": "19th century",
+        "event": "Folklore collection and documentation",
+        "significance": "Russian folklorists systematically record leshy traditions",
+        "source": "Afanasyev and other collectors"
+      },
+      {
+        "date": "20th century",
+        "event": "Soviet suppression and literary preservation",
+        "significance": "Traditional beliefs suppressed but preserved in literature",
+        "source": "Soviet-era records"
+      },
+      {
+        "date": "21st century",
+        "event": "Neopagan revival and popular culture",
+        "significance": "Renewed interest through Slavic neopaganism and media",
+        "source": "Contemporary sources"
+      }
+    ],
+    "modern_era": "The Leshy has seen revival in modern Slavic neopaganism and gained international recognition through fantasy media, particularly The Witcher series. Contemporary forest conservation movements sometimes invoke leshy imagery."
+  },
+
+  "cultural": {
+    "folklore": {
+      "traditions": [
+        "Leaving offerings of bread and tobacco at forest edges",
+        "Asking permission before entering deep forest",
+        "Wearing clothes backwards to escape leshy's domain",
+        "Avoiding whistling or loud noises in the forest",
+        "Respecting forest animals and not over-hunting"
+      ],
+      "stories": [
+        "Tales of lost travelers led astray until making proper offerings",
+        "Children abducted and returned as wild children",
+        "Hunters who befriended leshies and received good fortune",
+        "Territorial battles between neighboring forest spirits"
+      ],
+      "beliefs": "The Leshy embodies the forest itself - unpredictable, powerful, deserving respect. Proper conduct ensures safe passage; disrespect brings misfortune."
+    },
+    "indigenous": {
+      "cultures": [
+        "Russian",
+        "Ukrainian",
+        "Belarusian",
+        "Polish",
+        "Czech",
+        "Slovak"
+      ],
+      "significance": "Central to Slavic understanding of nature as inhabited by spiritual forces. Represents the need for respectful relationship with wilderness.",
+      "sensitivity_note": "Leshy traditions are part of living Slavic cultural heritage. Slavic neopagan communities maintain active spiritual relationships with these traditions.",
+      "respect_guidelines": "Approach as legitimate spiritual tradition, not mere superstition. Recognize continued cultural significance to Slavic communities."
+    },
+    "popular_culture": {
+      "literature": [
+        "\"The Wood Demon\" by Anton Chekhov (1889)",
+        "\"The Leshy\" by Nikolai Gogol",
+        "Numerous Russian fairy tales collected by Afanasyev"
+      ],
+      "film_tv": [
+        "The Witcher series (games and Netflix)",
+        "Various Russian folklore films",
+        "Hellboy II: The Golden Army (2008)"
+      ],
+      "games": [
+        "The Witcher video game series",
+        "Dungeons & Dragons adaptations",
+        "Slavic mythology-themed games"
+      ],
+      "other": [
+        "Modern Slavic neopagan practices",
+        "Environmental symbolism",
+        "Folk music and art"
+      ]
+    }
+  },
+
+  "protection": {
+    "survival_techniques": [
+      {
+        "method": "Leave offerings",
+        "description": "Place bread, salt, or tobacco at forest edge before entering",
+        "effectiveness": "high"
+      },
+      {
+        "method": "Wear clothes backwards",
+        "description": "Turn clothing inside-out and backwards to confuse the Leshy",
+        "effectiveness": "medium"
+      },
+      {
+        "method": "Ask permission",
+        "description": "Verbally request permission to enter the forest",
+        "effectiveness": "high"
+      },
+      {
+        "method": "Show respect",
+        "description": "Do not damage trees, disturb animals, or make excessive noise",
+        "effectiveness": "high"
+      },
+      {
+        "method": "Avoid deep forest at night",
+        "description": "Stay on paths and avoid remote areas after dark",
+        "effectiveness": "medium"
+      }
+    ]
+  },
+
+  "research": {
+    "researchers": [
+      {
+        "name": "Alexander Afanasyev",
+        "affiliation": "Folklorist",
+        "contribution": "Collected and published Russian fairy tales including leshy accounts",
+        "period": "19th century"
+      },
+      {
+        "name": "Vladimir Propp",
+        "affiliation": "Folklorist and scholar",
+        "contribution": "Analyzed morphology of folk tales including forest spirit narratives",
+        "period": "20th century"
+      }
+    ],
+    "ongoing_studies": "Contemporary study focuses on cultural anthropology, neopagan revival, and preservation of Slavic folk traditions."
+  },
+
+  "sources": [
+    {
+      "id": "afanasyev-folktales",
+      "type": "book",
+      "title": "Russian Fairy Tales",
+      "authors": ["Alexander Afanasyev"],
+      "publication": "Various editions",
+      "date": "1855-1863"
+    },
+    {
+      "id": "ivanits-1989",
+      "type": "book",
+      "title": "Russian Folk Belief",
+      "authors": ["Linda Ivanits"],
+      "publication": "M.E. Sharpe",
+      "date": "1989",
+      "isbn": "978-0873325783"
+    },
+    {
+      "id": "warner-2002",
+      "type": "book",
+      "title": "Russian Myths",
+      "authors": ["Elizabeth Warner"],
+      "publication": "University of Texas Press",
+      "date": "2002",
+      "isbn": "978-0292791657"
+    }
+  ]
+}
