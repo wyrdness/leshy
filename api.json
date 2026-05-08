@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-08",
     "repository": "https://github.com/wyrdness/leshy",
     "maintainers": [
       {
@@ -16,72 +16,148 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "leshy",
     "name": "Leshy",
-    "aliases": [],
-    "category": "ENTITY_SPIRIT",
-    "subcategory": "Forest Guardian",
-    "tags": [
-      "folklore",
-      "mythology"
+    "aliases": [
+      { "name": "Леший", "language": "Russian", "region": "Russia" },
+      { "name": "Leshak", "language": "Russian (variant)", "region": "Russia" },
+      { "name": "Lesovik", "language": "Russian (variant)", "region": "Russia" },
+      { "name": "Lesnik", "language": "Russian (variant)", "region": "Russia" },
+      { "name": "Lesun", "language": "Russian (variant)", "region": "Russia" },
+      { "name": "Borovoi", "language": "Russian", "region": "Russia", "meaning": "Of the pine barrens" },
+      { "name": "Gayevoi", "language": "Russian", "region": "Russia", "meaning": "Of the grove" },
+      { "name": "Lesnoi dedushka", "language": "Russian (euphemism)", "region": "Russia", "meaning": "Forest grandfather" },
+      { "name": "Lesnoi khozyain", "language": "Russian (euphemism)", "region": "Russia", "meaning": "Forest master" },
+      { "name": "Leszy", "language": "Polish", "region": "Poland" },
+      { "name": "Borowy", "language": "Polish", "region": "Poland", "meaning": "Of the forest/pine barrens" },
+      { "name": "Lisovyk", "language": "Ukrainian", "region": "Ukraine" },
+      { "name": "Miškinis", "language": "Lithuanian", "region": "Lithuania" },
+      { "name": "Mežainis", "language": "Latvian", "region": "Latvia" }
     ],
-    "status": "documented",
+    "category": "ENTITY_SPIRIT",
+    "subcategory": "Forest guardian / woodland deity",
+    "tags": [
+      "slavic",
+      "forest-spirit",
+      "shapeshifter",
+      "guardian",
+      "russia",
+      "eastern-europe",
+      "nature-deity",
+      "trickster",
+      "abductor"
+    ],
+    "status": "historical",
     "description": {
-      "summary": "The Leshy is a male woodland spirit from Slavic folklore who acts as protector and ruler of the forest.",
-      "full": "The Leshy is a male woodland spirit from Slavic folklore who acts as protector and ruler of the forest. Characterized by a green beard, grass-like hair, and the remarkable ability to change size from as tall as the tallest trees to as small as grass blades, the Leshy embodies the forest itself. He can appear in many forms: as a peasant, a familiar relative, various forest creatures, or a towering giant. The Leshy leads disrespectful travelers astray through disorienting illusions, can tickle people to death, and abducts children who wander too deep into the woods. However, he shows favor to those who respect the forest through proper offerings and conduct. Each Leshy rules a specific forest domain and may have territorial disputes with neighboring forest spirits, reflecting the diverse and unpredictable nature of the wilderness."
+      "summary": "A male woodland spirit from Slavic folklore who serves as supernatural guardian and ruler of the forest, capable of changing size and shape, leading travelers astray, and abducting children who venture too deep into the woods.",
+      "full": "Leshy is the tutelary forest deity of Slavic mythology, functioning as the master and protector of woodlands and all creatures within them. He embodies the forest itself and his power rises and falls with the seasons. In appearance he is highly variable: he may present as a tall man with a green beard and grass-like hair, as a familiar relative of the observer, as various forest animals, or as a towering giant matching the height of the tallest trees, only to shrink to grass level in open fields. He shares the forest's left-over-right inversion — his garments fasten on the wrong side, his shoes are on the wrong feet, and his left eye is typically larger than the right. Leshy's attitude toward humans is ambiguous and conditioned by their behavior: those who enter the forest respectfully, make proper offerings, and follow forest taboos may receive guidance to mushrooms, berries, or lost livestock. Those who disrespect the forest face disorientation, abduction, illness, or worse. He was a central figure in the practical spiritual economy of Slavic peasants, whose livelihoods depended on the forest for hunting, timber, berrying, herding, and agriculture. Hunters and shepherds entered explicit ritual pacts with Leshy to secure favorable outcomes, while ordinary forest-goers carried protective talismans and observed behavioral codes to avoid his wrath."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "The name derives from Old Slavic *lěsŭ (forest). Over 30 variant names exist across Slavic languages, many euphemistic, as directly naming the spirit was considered dangerous.",
+      "meaning": "Forest man; he of the forest",
+      "first_use": "Medieval Slavic oral tradition; first attested in written ethnographic sources from the 17th–19th centuries"
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "ENTITY_SPIRIT",
-      "type": "Forest Guardian",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "Nature spirit",
+      "subtype": "Forest guardian / tutelary deity",
+      "variant": "Slavic"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "domovoi", "name": "Domovoi", "relationship": "related", "description": "Slavic household spirit; counterpart to Leshy in the domestic sphere" },
+      { "id": "vodyanoy", "name": "Vodyanoy", "relationship": "related", "description": "Slavic water spirit; territorial counterpart ruling rivers and lakes" },
+      { "id": "kikimora", "name": "Kikimora", "relationship": "related", "description": "Slavic household/swamp spirit; sometimes identified as Leshy's wife in northern traditions" },
+      { "id": "basajaun", "name": "Basajaun", "relationship": "similar", "description": "Basque wild-man forest guardian; cross-cultural parallel" },
+      { "id": "green-man", "name": "Green Man", "relationship": "similar", "description": "European foliate head tradition of the forest spirit" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "coloration": ["pale or white skin resembling birch bark", "green hair and beard", "grey or red hair in some traditions"],
+      "features": [
+        { "feature": "Variable height", "description": "Stands as tall as the highest trees in the forest; shrinks to grass height in open clearings. Height is not fixed.", "frequency": "always" },
+        { "feature": "Green or grey beard", "description": "Long, unkempt beard described as green like moss or grey like tree bark", "frequency": "common" },
+        { "feature": "Asymmetric eyes", "description": "Left eye typically larger and different from the right; sometimes described as bulging or pale blue", "frequency": "common" },
+        { "feature": "Reversed clothing", "description": "Garments fastened left-over-right (reversed from normal), shoes worn on wrong feet; a marker of his liminal, inverted nature", "frequency": "always" },
+        { "feature": "Missing features", "description": "Some traditions describe a missing nostril, ear, or eye — one side of him is human, the other wild", "frequency": "occasional" },
+        { "feature": "Blue blood", "description": "In some traditions, his blood is blue rather than red", "frequency": "rare" }
+      ],
+      "morphology": "A phytoanthropomorphic (plant-human hybrid) being capable of manifesting as any forest creature, natural phenomenon, or human figure. His fundamental form is an old forester with bark-textured skin and organic features; all other forms are shapeshifts. He leaves no footprints or shadow when choosing to conceal his nature."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Shapeshifting", "description": "Can take any form: any human (including relatives of the observer), any animal (bear, wolf, owl, crow, frog, black goat), any natural phenomenon (whirlwind, fog, storm)", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Size manipulation", "description": "Can grow as tall as the tallest trees or shrink to the height of grass blades at will", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Disorientation", "description": "Causes travelers to become irreversibly lost through mind control, illusion, and manipulation of landmarks", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Animal control", "description": "Commands all forest animals; can direct prey toward or away from hunters; controls livestock that enter the forest", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Abduction", "description": "Kidnaps cursed children, particularly those who have been cursed by parents, replacing them with changelings (logs, straw bundles, or grotesque substitutes)", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Invisibility", "description": "Can move invisibly and leave no footprints", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Tickling to death", "description": "In some accounts, tickles victims to death", "frequency": "rare", "evidence_level": "folklore" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "variable",
+      "disposition": "variable",
+      "social_structure": "solitary",
+      "habitat_preference": ["old-growth forests", "deep pine forests (borovoi)", "groves", "remote wilderness"],
+      "diet": "Not described as consuming food; functions as a spirit rather than a biological creature",
+      "patterns": [
+        "Mood determines treatment of humans — punishment for disrespect, aid for the respectful",
+        "Most active at transitional times: midnight, dawn, noon, and on calendrical festivals (Ivan Kupala, Easter)",
+        "Sits on tree stumps, whittles wood; may attend summer forest weddings",
+        "Territorial — each Leshy rules a specific forest domain",
+        "Different Leshy may have disputes over territory",
+        "Goes dormant or weakens in winter; strongest in summer",
+        "Responds positively to profanity (which can repel him) and laughter"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Slavic forest regions of Eastern Europe. Leshy beliefs are most densely documented in the northern forest zones of Russia, Belarus, and Ukraine, extending into Poland and other Slavic territories wherever dense old-growth forest was central to peasant economy.",
+      "continents": ["Europe"],
+      "countries": ["Russia", "Belarus", "Ukraine", "Poland", "Slovakia", "Czech Republic"],
+      "regions": [
+        "Russian taiga and northern forests",
+        "Belarus forests",
+        "Ukrainian Carpathian forests",
+        "Polish forests",
+        "Eastern European boreal zone"
+      ]
     },
     "hotspots": [],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "1600-01-01",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Slavic oral tradition; written ethnographic documentation begins 17th–19th centuries"
+      },
+      "peak_activity_periods": [
+        { "period": "17th–19th centuries", "description": "Primary era of ethnographic collection; Leshy beliefs were integral to living peasant culture across Slavic forests" }
+      ],
+      "seasonal_patterns": "Leshy is weakest in winter (some accounts say he hibernates or goes dormant after October 4, the feast of St. Yerofei). He is most powerful from spring through summer, peaking around Ivan Kupala (June 24 / July 7 in the Julian calendar), when ritual pacts with hunters and shepherds were enacted."
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Leshy beliefs are rooted in the spiritual ecology of Slavic forest-dependent peasant communities. The forest provided the foundations of rural economy — hunting, herding, berry and mushroom gathering, timber, tar production — and the supernatural accountability Leshy represented reinforced ethical behavior toward the forest. Some scholars connect Leshy to the hypothesized Slavic deity Porewit, though this connection is uncertain.",
+      "earliest_accounts": "Pre-Christian Slavic oral tradition; written documentation begins with Christian-era ethnographic texts of the 17th century. Alexander Afanasyev's 19th-century collections (Народные русские сказки, 1855–63) contain major Leshy narratives.",
+      "folklore_connections": "Parallel figures include the Basque Basajaun, the Germanic Woodwose, the Lithuanian Miškinis, the Latvian Mežainis, and the broader 'Green Man' or 'Wild Man' traditions of Europe. Cross-cultural parallels suggest the Leshy represents a near-universal human tendency to personify the danger and mystery of deep forest."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1855-01-01", "event": "Alexander Afanasyev begins publishing Народные русские сказки (Russian Fairy Tales), the major academic collection of Slavic folklore including Leshy narratives", "significance": "Foundational academic documentation of Leshy in print", "source": "Afanasyev, A. (1855–63), Народные русские сказки" },
+      { "date": "1889-01-01", "event": "Anton Chekhov's play Леший (The Wood Demon) features a character nicknamed Leshy; the play was later reworked as Uncle Vanya", "significance": "Entry of Leshy into Russian literary culture", "source": "Chekhov, A. (1889), Леший (The Wood Demon)" },
+      { "date": "2023-01-01", "event": "Ukrainian animated film Mavka: The Forest Song features Leshy as a forest guardian character", "significance": "Contemporary representation of Leshy in global animation", "source": "Mavka: The Forest Song (2023)" }
+    ],
+    "modern_era": "Leshy remains a living figure in Slavic cultural memory and has experienced a revival through neo-Pagan and Rodnovery movements that seek to recover pre-Christian Slavic spirituality. The figure appears in video games (Inscryption), animated film (Mavka: The Forest Song, 2023), and contemporary Slavic-inspired fantasy literature."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
@@ -92,35 +168,91 @@
     "notable": [],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "leshy-evidence-afanasyev",
+        "type": "folklore collection",
+        "name": "Afanasyev's Народные русские сказки (Russian Fairy Tales)",
+        "date": "1855-01-01",
+        "description": "Major 19th-century academic collection of Russian folklore compiled by Alexander Afanasyev, containing numerous Leshy narratives that form the primary textual record of the belief.",
+        "status": "verified",
+        "analysis": "The standard scholarly reference for Slavic folklore; Leshy appears extensively throughout the collection.",
+        "source": "Afanasyev, A. (1855–63), Народные русские сказки"
+      }
+    ]
   },
+
   "theories": {
-    "paranormal": [],
-    "scientific": [],
+    "paranormal": [
+      {
+        "name": "Animistic forest guardian",
+        "description": "Leshy is a genuine spirit entity inhabiting forest ecosystems, representing the personified will and intelligence of the forest. This view persists in some contemporary Slavic Pagan and Rodnovery communities.",
+        "proponents": ["Contemporary Rodnovery practitioners"],
+        "evidence_cited": ["Consistency of accounts across centuries and geography", "Continued experiential reports from those practicing traditional forest rites"]
+      }
+    ],
+    "scientific": [
+      {
+        "name": "Anthropomorphization of forest hazards",
+        "description": "Leshy belief represents the cognitive anthropomorphization of the genuine dangers and mysteries of deep forest: disorientation (real risk in featureless northern forest), animal predation, and the economic dependence of peasant communities on a capricious environment. The folklore codified practical forest ethics into a personified enforcer.",
+        "proponents": ["Folklorists in the Slavic ethnographic tradition"],
+        "evidence_cited": ["Close correlation between Leshy behavioral rules and practical forest safety", "Universal cross-cultural parallels in forest spirit traditions", "Leshy's power over forest economy mirrors actual ecological dynamics"]
+      }
+    ],
     "skeptical": []
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Ritual hunter pacts with Leshy enacted on Easter or Ivan Kupala night, offering bread, salt, eggs, or blood from a finger in exchange for success",
+        "Shepherd rites of passage (free leave ceremony) involving circling the herd with icons and agreeing to forest taboos",
+        "Multiple methods for summoning Leshy documented in regional traditions",
+        "Protective rites: dressing inside-out, switching shoes, reciting prayers, or using copper bullets to drive off Leshy"
+      ],
+      "stories": [
+        "Leshy leads travelers irreversibly astray and restores them only if asked directly",
+        "Leshy abducts cursed children, replacing them with changelings; returned individuals may possess shamanic gifts",
+        "Leshy takes abducted girls as wives; their children vanish if the mother stays in human society",
+        "Two Leshy may dispute territory in violent confrontations with catastrophic effects on the forest"
+      ],
+      "beliefs": "In traditional Slavic peasant culture, Leshy was as real as any other environmental force. Hunters, shepherds, and gatherers conducted explicit pacts and rituals with him as a matter of economic necessity. He was simultaneously feared and respected, invoked and appeased, treated as a genuine party to human-forest relations."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
-      "games": [],
-      "other": []
+      "literature": [
+        "The Wood Demon (Леший) — Anton Chekhov (1889; reworked as Uncle Vanya)",
+        "Russian Fairy Tales — Alexander Afanasyev (1855–63)"
+      ],
+      "film_tv": [
+        "Mavka: The Forest Song (2023, Ukrainian animated film)"
+      ],
+      "games": [
+        "Inscryption (2021) — Leshy as forest-themed antagonist"
+      ],
+      "other": [
+        "Military 'Leshy' ghillie suits named for the forest camouflage spirit",
+        "Rodnovery and Slavic neo-Pagan revival traditions"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
+    "researchers": [
+      { "name": "Alexander Afanasyev", "affiliation": "Russian folklorist", "contribution": "Compiled Народные русские сказки (1855–63), the foundational academic collection of Russian folklore including extensive Leshy documentation", "period": "1855–1863" }
+    ],
     "organizations": [],
-    "ongoing_studies": "None documented"
+    "ongoing_studies": "Contemporary ethnographic and folklore research in Slavic studies continues to document Leshy traditions, particularly in the context of Rodnovery (Slavic neo-Pagan) movements and the revival of pre-Christian Slavic spirituality."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "afanasyev-1855", "type": "book", "title": "Народные русские сказки (Russian Fairy Tales)", "authors": ["Alexander Afanasyev"], "publication": "Moscow", "date": "1855" },
+    { "id": "wikipedia-leshy", "type": "website", "title": "Leshy", "url": "https://en.wikipedia.org/wiki/Leshy", "accessed": "2026-05-08" }
+  ]
 }
